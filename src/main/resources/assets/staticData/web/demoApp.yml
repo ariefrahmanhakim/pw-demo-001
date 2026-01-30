@@ -1,0 +1,12 @@
+username:
+  local: "tomsmith"
+  staging: "staging_user"
+  production: "prod_user"
+password:
+  local: "SuperSecretPassword!"
+  staging: "staging_password"
+  production: "prod_password"
+username_wrong:
+  local: !!str barfoo
+  staging: "barfoo"
+  production: "prod_user"

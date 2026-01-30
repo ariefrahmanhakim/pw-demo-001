@@ -1,0 +1,10 @@
+{
+  "endpoint": "/api/users",
+  "service": "api_reqres",
+  "headers": {
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+  },
+  "body": {},
+  "queryParam": {}
+}

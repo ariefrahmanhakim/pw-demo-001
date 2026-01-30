@@ -1,0 +1,9 @@
+{
+  "endpoint": "/api/users",
+  "service": "https://reqres.in",
+  "headers": {
+    "Accept": "application/json"
+  },
+  "queryParam": {},
+  "body": {}
+}

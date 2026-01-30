@@ -1,0 +1,6 @@
+toast_login_success_text:
+  en: "You logged into a secure area!"
+  id: "Anda berhasil login ke area aman!"
+toast_login_failed_text:
+  en: "Your username is invalid!"
+  id: "Username Anda tidak valid!"

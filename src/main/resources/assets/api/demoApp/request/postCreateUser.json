@@ -1,0 +1,12 @@
+{
+  "endpoint": "/api/users",
+  "service": "https://reqres.in",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "queryParam": {},
+  "body": {
+    "name": "John Doe",
+    "job": "QA Engineer"
+  }
+}

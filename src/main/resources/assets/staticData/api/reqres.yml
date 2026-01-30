@@ -1,0 +1,4 @@
+list_users:
+  local: "https://reqres.in/api/users"
+  staging: "https://reqres.in/api/users"
+  production: "https://reqres.in/api/users"

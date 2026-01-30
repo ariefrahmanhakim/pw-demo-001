@@ -1,0 +1,3 @@
+username: "//*[@id='username']"
+password: "//*[@id='password']"
+submit: "//*[@id='login']/button"
