@@ -13,33 +13,33 @@ environment=local
 translation=en
 
 # Input headless with true or false (remote mode not supported) #
-headless=false
+headless=true
 
 # Input multiple instance with true or false
-multipleInstance=true
+multipleInstance=false
 
 # Input automatically open report with true or false
 autoOpenReport=true
 
 # Input run mode: local (laptop) or remote (pc server) #
-runMode=local
+runMode=remote
 
-# Input remote server endpoint (used when runMode=remote, e.g., http://a5.taila320b3.ts.net:3000) #
+# Input remote server endpoint (used when runMode=remote, e.g., http://mini-pc-server.taila320b3.ts.net:3003) #
 # Auto-set cdpEndpoint based on runMode and browser
 if [ "$runMode" = "remote" ]; then
   # Set CDP endpoint berdasarkan browser yang dipilih (HTTP port untuk Docker)
   case "$browser" in
     chromium)
-      cdpEndpoint="http://a5.taila320b3.ts.net:3000"
+      cdpEndpoint="http://mini-pc-server.taila320b3.ts.net:3003"
       ;;
     firefox)
-      cdpEndpoint="http://a5.taila320b3.ts.net:3001"
+      cdpEndpoint="ws://mini-pc-server.taila320b3.ts.net:3004"
       ;;
     webkit)
-      cdpEndpoint="http://a5.taila320b3.ts.net:3002"
+      cdpEndpoint="ws://mini-pc-server.taila320b3.ts.net:3005"
       ;;
     *)
-      cdpEndpoint="http://a5.taila320b3.ts.net:3000"
+      cdpEndpoint="http://mini-pc-server.taila320b3.ts.net:3003"
       ;;
   esac
 else
